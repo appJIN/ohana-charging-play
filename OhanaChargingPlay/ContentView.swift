@@ -261,6 +261,7 @@ struct ContentView: View {
         }
         .onReceive(timer) { input in
             currentTime = input
+            batteryManager.updateBatteryStatus()
         }
     }
 }
