@@ -11,9 +11,9 @@
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
     <title>Ohana Charging Play (OCP)</title>
-    <link rel="manifest" href="manifest.json?v=2.7.0">
+    <link rel="manifest" href="manifest.json?v=3.0.0">
     <link rel="apple-touch-icon" href="icon-192.png">
-    <link rel="stylesheet" href="style.css?v=2.7.0">
+    <link rel="stylesheet" href="style.css?v=3.0.0">
 </head>
 <body>
     <div class="ocp-container">
@@ -21,12 +21,12 @@
         <header class="ocp-header">
             <div class="brand">
                 <span class="brand-title">OHANA CHARGING PLAY</span>
-                <span class="brand-subtitle">OCP v2.7 • SMART ACCURATE SYNC</span>
+                <span class="brand-subtitle">ALWAYS-ON DISPLAY</span>
             </div>
-            <button id="themeBtn" class="theme-btn" title="Change Color">🎨</button>
+            <button id="themeBtn" class="theme-btn" title="Change Theme">🎨</button>
         </header>
 
-        <!-- Main Display / Animation -->
+        <!-- Main Animation Stage -->
         <main class="animation-stage">
             <div class="glow-halo"></div>
             
@@ -35,7 +35,7 @@
             <div class="pulse-ring ring-2"></div>
             <div class="rotating-ring"></div>
 
-            <!-- Core HUD Display -->
+            <!-- Core Clean HUD Display -->
             <div class="hud-center">
                 <div class="bolt-icon" id="boltIcon">⚡</div>
                 <div class="percent-container">
@@ -43,26 +43,19 @@
                     <span class="percent-sign">%</span>
                 </div>
                 <div class="status-badge" id="chargingStatus">CHARGING</div>
-
-                <!-- Quick Adjustment Controls -->
-                <div class="quick-adjust" id="quickAdjust">
-                    <button id="btnMinus" class="adjust-pill" title="১% কমান" aria-label="Decrease 1%">−</button>
-                    <span id="rateLabel" class="rate-indicator">লাইভ চার্জিং সক্রিয়</span>
-                    <button id="btnPlus" class="adjust-pill" title="১% বাড়ান" aria-label="Increase 1%">+</button>
-                </div>
             </div>
         </main>
 
-        <!-- Bottom Clean Status -->
+        <!-- Bottom Minimal Status -->
         <footer class="ocp-footer">
             <div class="screen-awake-tag">
                 <span class="green-dot"></span>
-                <span>ডিসপ্লে অন • লাইভ চার্জিং সিঙ্ক</span>
+                <span>ডিসপ্লে অন • চার্জ হচ্ছে</span>
             </div>
         </footer>
     </div>
 
-    <!-- Cache Buster ensures Safari runs the new real-time script -->
-    <script src="app.js?v=2.7.0"></script>
+    <!-- Clean Engine v3.0 -->
+    <script src="app.js?v=3.0.0"></script>
 </body>
 </html>
